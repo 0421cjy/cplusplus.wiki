@@ -11,4 +11,46 @@ Welcome to the cplusplus wiki!
 https://www.slideshare.net/Ruvendix1/google-coding-guide?qid=02c108d8-68f2-49c4-b607-74993a292885&v=&b=&from_search=7
 ***
 
+namespace self_practice
+{
+	class TestOrder
+	{
+	public :
+		typedef std::unordered_map<int, int*> testType;
+		using self_practice;
+
+		enum class enumClass
+		{
+			one = 1,
+			two = 2,
+		};
+
+		static const int object;
+
+		TestOrder() {}
+		virtual ~TestOrder() {}
+
+	protected:
+
+		void testProtectedFunc() {}
+
+	private:
+
+		void testPrivateFunc() {}
+
+	public:
+
+		int publicTestVariable;
+
+	protected:
+
+		int protectedTestVariable;
+
+	private:
+
+		int privateTestVariable;
+
+	};
+
+}	// namespace
 
