@@ -51,6 +51,46 @@ https://www.slideshare.net/Ruvendix1/google-coding-guide?qid=02c108d8-68f2-49c4-
 	};
 
 
+#pragma once
+
+#include "세나2 프로젝트.h"
+#include "제삼자 라이브러리.h"
+#include 〈C 표준 라이브러리.h〉
+#include 〈C++ 표준 라이브러리〉
+
+// 해당파일에서 사용할 매크로선언
+
+// 전역 전방선언
+// 외부네임스페이스 전방선언
+
+namespace LM
+{
+    // 전방선언
+
+    class C : public B
+    {
+        // using
+        // inner-class
+
+     private:
+        // 멤버변수
+
+    public:
+        // 공개 메소드
+
+    protected:
+        // 보호 메소드
+
+    private:
+        // 비공개 메소드
+    };
+
+    // 클래스 외부선언함수 (예: 연산자오버로딩)
+
+    // 외부에서 사용할 클래스 매크로선언
+    // extern 선언
+}
+
 
 함수 단에서 에러 처리와 ASSERT 어떻게 사용할 것인가?
 
